@@ -7,6 +7,7 @@ for i in range(n):
     v=s[m-i-1]
     if l!=v:
         is_palindrome = False  
+        break
 if is_palindrome:
     print("palindrome")
 else:
