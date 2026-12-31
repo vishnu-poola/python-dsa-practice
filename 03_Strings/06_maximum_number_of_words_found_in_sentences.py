@@ -45,5 +45,4 @@ class Solution:
         for i in sentences:
             words = i.split()
             count = max(len(words), count)
-
         return count
